@@ -39,21 +39,31 @@ sudo nano /var/ossec/etc/ossec.conf
 ```
 
 Inside the ossec.conf file do a Ctrl+W and type <ossec_config> then hit enter
+
 <img width="863" height="508" alt="image" src="https://github.com/user-attachments/assets/78a7d4bb-db35-4b79-94b5-7c27d65b786a" />
+
 <img width="868" height="485" alt="image" src="https://github.com/user-attachments/assets/4c37b575-0c35-4805-ae4d-657e4ac0c9f8" />
+
 It will highlight the first <ossec_config>, do Ctrl+W and press enter again
 
 You should be here once doing Ctrl+W, it should look like this.
+
 <img width="1911" height="915" alt="image" src="https://github.com/user-attachments/assets/b08f6bb3-7aaf-4497-a3a1-7703df7b480f" />
+
 change the <remote> configurations to this exact same one
+
 <img width="598" height="244" alt="image" src="https://github.com/user-attachments/assets/979ada5d-cc86-4702-923e-a07fa0c492ad" />
+
 Once done, Ctrl+O to save then Ctrl+X to exit.
 
 ## Step 3: Configure or Double Check your Virtual Network Editor
 
 Go back to your VMware then Edit>Virtual Network Editor and make sure VMWare8 is set to NAt and the local DHCP service is checked.
+
 <img width="603" height="529" alt="image" src="https://github.com/user-attachments/assets/a02abd37-e08d-4737-8435-d090c7fa49e8" />
+
 Go to your VMWare again and choose CSR1000V or “Router then Power>Start Up Guest ”
+
 <img width="489" height="426" alt="image" src="https://github.com/user-attachments/assets/5068b3c8-66ac-4040-95a6-cd1104694921" />
 
 Once started copy and paste this configuration on your router VM
@@ -115,7 +125,9 @@ if it gives no output, ossec.conf works.
 
 Now go to your SecureCRT, enter these credentials and connect
 <img width="397" height="393" alt="image" src="https://github.com/user-attachments/assets/fa52ba0a-1fa0-4130-bf68-ff749b1b8420" />
+
 If this appeared, just click OK, then enter your username and strictly put wrong credentials as an act of bruteforce. 
+
 <img width="386" height="252" alt="image" src="https://github.com/user-attachments/assets/4b459cfc-dba7-4b0d-b108-947be6d631e0" />
 
 ## Step 5: Check your Wazuh Dashboard
@@ -123,7 +135,9 @@ If this appeared, just click OK, then enter your username and strictly put wrong
 Once done, website and enter the IP Address of your Wazuh. 
 
 https://<IP_ADDRESS_HERE/
+
 <img width="1919" height="1080" alt="image" src="https://github.com/user-attachments/assets/aaf5c086-235b-48a9-8838-a7bfe6277cf8" />
+
 Once inside, the credenials are
 
 admin
@@ -131,11 +145,17 @@ admin
 C1sc0123..
 
 Go to threat hunting
+
 <img width="1909" height="956" alt="image" src="https://github.com/user-attachments/assets/3bdb1eae-fcd2-4528-939c-fed86bc624ae" />
+
 Click Events
+
 <img width="1911" height="876" alt="image" src="https://github.com/user-attachments/assets/28438155-cbe8-4878-8893-14e7cd9cb9c3" />
+
 These logs should appear
+
 <img width="1913" height="859" alt="image" src="https://github.com/user-attachments/assets/4c0a4be5-3d97-4b25-abfe-c97fe1454b6e" />
+
 
 <ossec_config>
 
